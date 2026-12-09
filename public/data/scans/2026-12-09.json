@@ -1,0 +1,233 @@
+{
+  "meta": {
+    "lastScan": "2026-12-09",
+    "gradeA": 1,
+    "gradeB": 4,
+    "passedVerification": 16,
+    "notes": "Nextcloud is the standout: a fully remote Event & Trade Show Manager role where you would own their trade shows end to end. Global Maritime Forum is the impact pick, closing 31 December. Pandora, Kolsquare, LONGi and DTU Partnership have closed, and Tourism Ireland and WWF are past their deadlines."
+  },
+  "health": [
+    {
+      "source": "LinkedIn (Denmark, EU remote, Sofia)",
+      "actor": "curious_coder/linkedin-jobs-scraper",
+      "status": "ok",
+      "items": 348,
+      "notes": "14 searches, 336 unique, 125 dropped as Danish-language, 86 outside Capital Region, 103 off-role titles, 22 shortlisted and read in full"
+    },
+    {
+      "source": "The Hub",
+      "actor": "WebFetch",
+      "status": "ok",
+      "items": 63,
+      "notes": "Mostly engineering, sales and student roles; Complir Marketing Manager is the one English-first fit"
+    },
+    {
+      "source": "climate.jobs Denmark",
+      "actor": "WebFetch",
+      "status": "ok",
+      "items": 8,
+      "notes": "Nothing new in your lane; Climate Collective still online (13 more listings are behind a paywall)"
+    },
+    {
+      "source": "Hobo Copenhagen (Strawberry jobs)",
+      "actor": "WebSearch + WebFetch",
+      "status": "ok",
+      "items": 1,
+      "notes": "Only the old House Creator role (Danish required, deadline passed)"
+    }
+  ],
+  "dream": [
+    {
+      "name": "Mesh Community",
+      "hit": false,
+      "roles": "Matrikel 1 Event Coordinator needs Danish and its deadline passed. Already applied."
+    },
+    {
+      "name": "Hobo Copenhagen",
+      "hit": false,
+      "roles": "Nothing new. Hotel opens Q1 2027, keep watching."
+    },
+    {
+      "name": "Klimate / Nordic Carbon Removal Association",
+      "hit": false,
+      "roles": "Nothing new."
+    },
+    {
+      "name": "Copenhagen Capacity",
+      "hit": false,
+      "roles": "Nothing new."
+    },
+    {
+      "name": "State of Green",
+      "hit": false,
+      "roles": "Nothing found"
+    },
+    {
+      "name": "BLOXHUB",
+      "hit": false,
+      "roles": "Nothing found"
+    },
+    {
+      "name": "CLEAN",
+      "hit": false,
+      "roles": "Nothing found"
+    },
+    {
+      "name": "TechBBQ",
+      "hit": false,
+      "roles": "Head of Partnerships listing is closed. Nothing new."
+    }
+  ],
+  "jobs": [
+    {
+      "salary": "",
+      "source": "LinkedIn",
+      "scanDate": "2026-12-09",
+      "verified": true,
+      "dreamCompany": false,
+      "id": "nextcloud-event-trade-show-manager",
+      "grade": "A",
+      "track": "events",
+      "country": "REMOTE",
+      "title": "Event & Trade Show Manager",
+      "company": "Nextcloud",
+      "location": "European Union (remote)",
+      "workModel": "Remote, full-time",
+      "posted": "7 Dec 2026",
+      "url": "https://www.linkedin.com/jobs/view/4498095753/",
+      "notes": "You would own Nextcloud's international B2B trade shows end to end: picking the events, booth production, suppliers, on-site execution and follow-up, fully remote and in English. Lead with Nordic Fintech Week and the 50+ events, especially the supplier, budget and logistics side. Honest gaps: they ask for 3+ years and ideally tech trade show experience, and it is open source software rather than an impact sector; over 100 people have clicked apply, so apply soon."
+    },
+    {
+      "salary": "Competitive",
+      "source": "LinkedIn",
+      "scanDate": "2026-12-09",
+      "verified": true,
+      "dreamCompany": false,
+      "id": "global-maritime-forum-project-manager-annual-summit",
+      "grade": "B",
+      "track": "programme",
+      "country": "DK",
+      "title": "Senior/Project Manager, Strategic Initiatives and Annual Summit",
+      "company": "Global Maritime Forum",
+      "location": "Copenhagen",
+      "workModel": "Hybrid, full-time",
+      "posted": "3 Dec 2026",
+      "url": "https://www.linkedin.com/jobs/view/4497304614/",
+      "notes": "A Copenhagen not-for-profit working on shipping decarbonisation, and you would help drive its Annual Summit of about 200 senior leaders plus new initiatives, all in English. It is the most impact-aligned role this week. Honest gaps: they ask for 6 to 8 years and knowledge of the maritime sector, so pitch the Project Manager level, lead with summit-scale delivery and your social entrepreneurship master, and apply before the 31 December deadline."
+    },
+    {
+      "salary": "",
+      "source": "LinkedIn",
+      "scanDate": "2026-12-09",
+      "verified": true,
+      "dreamCompany": false,
+      "id": "arista-event-marketing-specialist-remote",
+      "grade": "B",
+      "track": "events",
+      "country": "REMOTE",
+      "title": "Event Marketing Specialist - Remote",
+      "company": "Arista Networks",
+      "location": "Remote, anywhere in Europe (listed under Sofia)",
+      "workModel": "Remote, contract",
+      "posted": "8 Dec 2026",
+      "url": "https://www.linkedin.com/jobs/view/4499008915/",
+      "notes": "Running EMEA events for a networking company end to end: venues, suppliers, registration, attendee comms and post-event analysis, fully remote from Copenhagen. Lead with your multi-stream event logistics and the partner and supplier work. Honest gaps: it is listed as a contract, not permanent, and it is corporate tech marketing, so ask about length and conversion."
+    },
+    {
+      "salary": "",
+      "source": "LinkedIn",
+      "scanDate": "2026-12-09",
+      "verified": true,
+      "dreamCompany": false,
+      "id": "european-sperm-bank-marketing-project-coordinator",
+      "grade": "B",
+      "track": "marketing",
+      "country": "DK",
+      "title": "Marketing Project Coordinator, Donor Recruitment",
+      "company": "European Sperm Bank",
+      "location": "Copenhagen",
+      "workModel": "On-site, full-time",
+      "posted": "7 Dec 2026",
+      "url": "https://www.linkedin.com/jobs/view/4499280218/",
+      "notes": "You would own your own projects such as Pride activities and student activations, and keep campaigns across five cities and three countries on track with suppliers and partners. English is enough (Danish or German is a nice to have) and they ask for 1 to 3 years, which fits you well. Honest gaps: on-site, a Coordinator title that will likely sit below 40,000, and an unusual sector, so check you are comfortable with it."
+    },
+    {
+      "salary": "Competitive plus warrants",
+      "source": "The Hub",
+      "scanDate": "2026-12-09",
+      "verified": true,
+      "dreamCompany": false,
+      "id": "complir-marketing-manager",
+      "grade": "B",
+      "track": "marketing",
+      "country": "DK",
+      "title": "Marketing Manager",
+      "company": "Complir",
+      "location": "Copenhagen (Flæsketorvet)",
+      "workModel": "On-site, full-time",
+      "posted": "Not shown",
+      "url": "https://thehub.io/jobs/6b0d7ec63c54375ffd511cab",
+      "notes": "First marketing hire at an English-speaking startup doing product compliance and Digital Product Passports for retailers, so close to the circular economy world. Events and community are part of the scope and they care more about what you have built than years. Honest gap: it is a broad B2B marketing role (content, email, positioning), not events-led, so lead with Mekitsi.Club and your growth work at Julia's Food Feels alongside the events."
+    },
+    {
+      "salary": "",
+      "source": "LinkedIn",
+      "scanDate": "2026-12-09",
+      "verified": true,
+      "dreamCompany": false,
+      "id": "demant-ai-community-senior-specialist",
+      "grade": "C",
+      "track": "community",
+      "country": "DK",
+      "title": "AI Community Senior Specialist",
+      "company": "Demant",
+      "location": "Smørum (near Copenhagen)",
+      "workModel": "Hybrid, full-time",
+      "posted": "4 Dec 2026",
+      "url": "https://www.linkedin.com/jobs/view/4497545737/",
+      "notes": "Building and running internal communities of AI ambassadors and champions across Demant, so real community work in an English-speaking global company. Honest gaps: it sits in HR, asks for 5+ years in community, internal comms or change management, and Smørum is a commute; deadline 17 December."
+    },
+    {
+      "salary": "",
+      "source": "LinkedIn",
+      "scanDate": "2026-12-09",
+      "verified": true,
+      "dreamCompany": false,
+      "id": "dtu-esa-bic-programme-manager",
+      "grade": "X",
+      "track": "programme",
+      "country": "DK",
+      "title": "Manager for European Space Agency's Business Incubation Centre in Denmark - DTU Space",
+      "company": "DTU - Technical University of Denmark",
+      "location": "Kongens Lyngby",
+      "workModel": "Full-time",
+      "posted": "8 Dec 2026",
+      "url": "https://www.linkedin.com/jobs/view/4499239648/",
+      "notes": "Exactly the startup and ecosystem programme work you want, but it requires professional fluency in Danish and 5+ years of programme management, so it is shown only so you know it exists."
+    },
+    {
+      "id": "longi-sr-marketing-specialist-exhibitions-events",
+      "removed": true
+    },
+    {
+      "id": "dtu-partnership-officer-energy-offshore",
+      "removed": true
+    },
+    {
+      "id": "pandora-coordinator-event-activations",
+      "removed": true
+    },
+    {
+      "id": "kolsquare-b2b-community-influencer-manager",
+      "removed": true
+    },
+    {
+      "id": "tourism-ireland-publicity-partnerships-manager",
+      "removed": true
+    },
+    {
+      "id": "wwf-denmark-senior-project-manager-footprint",
+      "removed": true
+    }
+  ]
+}
